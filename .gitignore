@@ -1,0 +1,75 @@
+# =========================
+# Unreal Engine
+# =========================
+
+# Build products
+Binaries/
+Build/
+DerivedDataCache/
+
+# Intermediate files
+Intermediate/
+Saved/
+
+# Local editor config
+.vs/
+.idea/
+*.sln
+*.xcodeproj
+*.xcworkspace
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# Visual Studio user files
+*.VC.db
+*.VC.opendb
+*.vsconfig
+*.user
+*.userprefs
+
+# Mac
+.DS_Store
+
+# Linux
+*.swp
+*.swo
+
+# Crash reports
+crashinfo-*
+
+# Logs
+*.log
+
+# Unreal auto-generated files
+*.uatbuildrecord
+*.tmp
+*.target
+*.manifest
+
+# Shader cache
+**/ShaderCache/
+**/Shaders/WorkingDirectory/
+
+# Unreal Editor per-user settings
+Config/DefaultEditorPerProjectUserSettings.ini
+
+# =========================
+# Optional (usually ignored)
+# =========================
+
+# If you do NOT want to track packaged builds
+# PackagedBuilds/
+
+# If you use Live Coding
+# LiveCodingModules/
+
+# =========================
+# DO NOT IGNORE THESE
+# =========================
+# Keep these tracked:
+# - Config/
+# - Content/
+# - Source/
+# - *.uproject
